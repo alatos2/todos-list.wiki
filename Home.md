@@ -1,4 +1,4 @@
-![](https://drive.google.com/file/d/1clbpzGjGxPCd-bFNvyiZXORU19oRCplo/view?usp=sharing)
+![](https://github.com/alatos2/todos-list/blob/main/wiki_images/todos.PNG)
 # Welcome to the todos-list-app technical documentation!
 ### Table of Contents
 * Introduction
