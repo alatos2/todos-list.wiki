@@ -2,7 +2,7 @@
 # Welcome to the todos-list-app technical documentation!
 ### Table of Contents
 * [Introduction](https://github.com/alatos2/todos-list/wiki/Introduction)
-* [Technical Usage](https://github.com/alatos2/todos-list/wiki/Technical-Usage)
+* [How to use](https://github.com/alatos2/todos-list/wiki/2.-How-to-use)
 * [Bugs Detection](https://github.com/alatos2/todos-list/wiki/Bugs-Detection)
 * [Test](https://github.com/alatos2/todos-list/wiki/Test)
 * [App Performance Audit](https://github.com/alatos2/todos-list/wiki/5.-App-Performance-Audit)
